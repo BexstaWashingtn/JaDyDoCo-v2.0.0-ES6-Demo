@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Interface Map",
+    "type": "Declarative UI",
+    "description": "Die Oberfläche entsteht aus verschachtelten JavaScript-Objekten statt aus statischem HTML.",
+    "status": "rendered"
+  },
+  {
+    "title": "Remote Data Cards",
+    "type": "JSON Template",
+    "description": "Diese Karten werden aus einer JSON-Datei geladen und über eine Template-Funktion gerendert.",
+    "status": "async"
+  },
+  {
+    "title": "Interaction Layer",
+    "type": "Events",
+    "description": "Buttons, Filter und Counters zeigen, dass native Browser-Events direkt gebunden werden.",
+    "status": "active"
+  }
+]
