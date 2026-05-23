@@ -73,6 +73,26 @@ The entire interface is generated through JavaScript maps.
 
 ---
 
+# Live Demo
+
+Explore the public JaDyDoCo ES6 demo application online:
+
+👉 https://jadydoco-v2-es6-demo.vercel.app/
+
+The demo showcases:
+
+- recursive DOM rendering
+- declarative UI maps
+- procedural interface generation
+- dynamic component structures
+- remote JSON rendering
+- event handling
+- lightweight runtime architecture
+
+The complete interface is generated dynamically using JaDyDoCo.
+
+---
+
 # Project Structure
 
 ```txt
